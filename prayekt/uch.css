@@ -1,0 +1,81 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+     background-color: rgb(23, 26, 30);  
+     width: 100%;
+     height: 100%;
+}
+.container{
+    display: flex;
+     justify-content: center;
+     width: 100%;
+     margin: auto;
+}
+.wrapper{
+    background-color: rgb(20, 20, 20);
+    width: 500px;
+    height: 440px;
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    border: 1px solid white;
+}
+.login{
+    margin-left: 20px;
+    margin-top: -417px;
+    color: rgb(189, 189, 189);
+    font-size: 40px;  
+}
+.i{
+    color: white;
+    padding-left: 10px;
+    font-size: 20px;
+    width: 380px;
+    height: 40px;
+    margin-top: 500px;
+    background-color: #171a1e;
+    border: 0.15px solid white;
+}
+.text3{
+    margin-top:  80px;
+    color: white;
+}
+.text4{
+    margin-top: 50px;
+}
+.text5{
+    margin-top: 50px;
+}
+.qora{
+    width: 380px;
+    height: 40px;
+    margin-top: -1px;
+    background-color: #171a1e;
+    border: 1px solid #ffffff62;
+    border-top: none;
+}
+.logi{
+    width: 380px;
+    height: 60px;
+    border-radius: 10px;
+    margin-top: 30px;
+    background-color: rgb(69, 160, 160);
+    font-size: 28px;
+}
+.sign{
+    color: white;
+    margin-top: 70px;
+    text-decoration: none;
+}
+.reset{
+    color: white;
+    margin-top: -15px;
+    margin-left: 80px;
+}
+.rese{
+    padding-top: 70px;
+}
